@@ -1,96 +1,77 @@
-## Hey 👋, I'm Hamza Hamal  
-**Full Stack & React Native Engineer (4+ Years Experience)**
+<div align="center">
 
-[![Gmail Badge](https://img.shields.io/badge/-hamalhamza@gmail.com-c14438?style=flat&logo=Gmail&logoColor=white)](mailto:hamalhamza@gmail.com)
-[![LinkedIn Badge](https://img.shields.io/badge/-HamzaHamal-0072b1?style=flat&logo=Linkedin&logoColor=white)](https://www.linkedin.com/in/HamzaHamal/)
-[![GitHub Badge](https://img.shields.io/badge/-Hamza109-grey?style=flat&logo=github&logoColor=white)](https://github.com/Hamza109)
-[![Portfolio Badge](https://img.shields.io/badge/Portfolio-Web-blue?style=flat)](https://hamza-hamal.vercel.app/)
+<img src="https://hamza-hamal.vercel.app/og-image.png" alt="HamzaOS — Hamza Hamal" width="100%" />
 
----
+# Hamza Hamal
 
-### 👨‍💻 About Me
-I’m a **Full Stack & React Native Engineer** with **4+ years of experience** building **scalable, production-grade mobile and web applications**.  
-I specialize in **React Native, Next.js, Node.js, Laravel, Prisma ORM**, and **secure API-driven systems**.
+**Full Stack Developer | AI Agents & Tooling @ TCS · Bengaluru**
 
-I focus on:
-- Clean architecture & modular systems  
-- Performance optimization & caching  
-- Secure RBAC-based platforms  
-- Building real-world, impact-driven products  
+[Portfolio](https://hamza-hamal.vercel.app) · [Resume](https://hamza-hamal.vercel.app/Hamza-Hamal-Resume.pdf) · [LinkedIn](https://www.linkedin.com/in/hamza-hamal/) · [Email](mailto:hamalhamza@gmail.com)
 
-> **“We don’t fail when we lose, we fail when we quit.”**
+</div>
 
----
+```text
+hamza@hamzaos:~$ whoami
+Full Stack Developer building AI agent tooling, mobile apps and web platforms.
+Currently: token optimization for AI coding agents at TCS.
+Previously: government, healthcare and e-commerce systems in production.
+```
 
-### 🔭 Currently Working On
-- **SISL Infotech** – Full Stack Developer  
-  - Counsel Fee Management System (Role-Based Admin Platform)  
-  - E-Nyaya Sarthi (AI-based Legal Services Platform)
+## 🖥️ HamzaOS
 
----
+My portfolio boots like a desktop operating system — dock, draggable windows, a working terminal, and a case-study page for every project, themed after the product itself.
 
-### 🧠 Key Highlights
-- Digitized large-scale government workflows, reducing processing time by **~80%**
-- Built **AI-powered legal search** using **RAG + Qdrant Vector DB**
-- Developed **cross-platform React Native apps** used in production
-- Designed **secure RBAC architectures** with district & role-level data scoping
-- Improved app performance by **25–40%** using caching, memoization & query optimization
+**→ [hamza-hamal.vercel.app](https://hamza-hamal.vercel.app)** · try `whoami`, `projects`, `hire` in the terminal
 
----
+## 📊 Selected impact
 
-### 🛠️ Tech Stack
+- **60–80% fewer agent searches** and up to **18% fewer input tokens** — Tokenomics Platform benchmarks at TCS, with answers **21–37% faster** and no loss in accuracy
+- **~80% faster bill processing** — Counsel Fee Management System, digitizing a paper-based government workflow
+- **>85% answer accuracy, sub-3s responses** — RAG pipeline over legal documents for E-Nyaya Sarthi
+- **784 media assets migrated** — Supabase → Cloudflare R2 for WOLFX, with zero broken image URLs
 
-#### Frontend
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
-![React Native](https://img.shields.io/badge/react_native-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
-![Next.js](https://img.shields.io/badge/next.js-black?style=for-the-badge&logo=next.js)
-![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
-![Expo](https://img.shields.io/badge/expo-000020?style=for-the-badge&logo=expo)
+## 🚀 Featured projects
 
-#### Backend
-![Node.js](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
-![Laravel](https://img.shields.io/badge/laravel-%23FF2D20.svg?style=for-the-badge&logo=laravel&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi)
-![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=Prisma)
+| Project | What it is | Case study |
+|---|---|---|
+| **Tokenomics Platform** | Token optimization for AI coding agents — code knowledge graph + RAG + request compression, OpenTelemetry telemetry | [Read →](https://hamza-hamal.vercel.app/work/tokenomics) |
+| **WOLFX** | Full-stack streetwear e-commerce platform — storefront, admin, payments, media pipeline · [wolfx.in](https://wolfx.in) | [Read →](https://hamza-hamal.vercel.app/work/wolfx) |
+| **Elite Chauffeurs** | Booking platform with pricing engine, Google Maps fare estimation and Stripe Checkout | [Read →](https://hamza-hamal.vercel.app/work/elite-chauffeurs) |
+| **E-Nyaya Sarthi** | AI legal services platform (mobile + web) for citizens across J&K | [Read →](https://hamza-hamal.vercel.app/work/e-nyaya-sarthi) |
+| **All-Cures** | Healthcare app with real-time patient–provider chat and payments | [Read →](https://hamza-hamal.vercel.app/work/all-cures) |
+| **College Dwarka** | Career guidance & lead management platform · [collegedwarka.com](http://collegedwarka.com) | [Read →](https://hamza-hamal.vercel.app/work/college-dwarka) |
 
-#### Databases & AI
-![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white)
-![Qdrant](https://img.shields.io/badge/Qdrant-ff4f8b?style=for-the-badge)
-![OpenAI](https://img.shields.io/badge/OpenAI-000000?style=for-the-badge&logo=openai)
+## 🛠️ Stack
 
-#### DevOps & Tools
-![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker)
-![GitHub Actions](https://img.shields.io/badge/github%20actions-2088FF?style=for-the-badge&logo=github-actions)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman)
+![React Native](https://img.shields.io/badge/React_Native-20232A?style=flat&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=nextdotjs&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white)
+![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat&logo=nestjs&logoColor=white)
+![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat&logo=prisma&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
+![RAG](https://img.shields.io/badge/RAG_·_Qdrant-DC244C?style=flat&logo=qdrant&logoColor=white)
+![Stripe](https://img.shields.io/badge/Stripe-635BFF?style=flat&logo=stripe&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
+![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=flat&logo=anthropic&logoColor=white)
 
----
+**Mobile & Frontend:** React Native, Expo, React, Next.js, TypeScript, Redux Toolkit, TanStack Query, Tailwind CSS
+**Backend:** Node.js, NestJS, Express, Laravel, FastAPI, Prisma, PostgreSQL, MySQL, WebSockets, JWT/RBAC
+**AI & Search:** RAG, Qdrant, knowledge graphs, AI agents & orchestration, spec-driven development, OpenTelemetry
+**AI Coding Tools:** Claude Code, GitHub Copilot, Kiro, Cursor
 
-### 🚀 Featured Projects
-- **All Cures** – Cross-platform healthcare app (React Native)
-- **College Dwarka** – Career guidance & lead management platform
-- **E-Nyaya Sarthi** – AI-based legal services platform
-- **Reglex Global Consulting** – Multi-tenant Headless CMS (Next.js 15 + Prisma)
+## 💼 Experience
+
+- **TCS** — IT Analyst, Bengaluru · Apr 2026 – Present · AI agent tooling & token optimization
+- **SISL Infotech** — Full Stack Developer · Oct 2025 – Mar 2026 · E-Nyaya Sarthi, Counsel Fee Management
+- **Krishrad Innovations** — Full Stack & React Native Developer · Oct 2024 – Jul 2025 · INRDeals, College Dwarka
+- **Etherium Technologies** — React Native Developer · Feb 2021 – Sep 2024 · All-Cures
 
 ---
 
-### 📚 Currently Learning
-- Advanced **System Design**
-- **AI + RAG pipelines**
-- Performance-focused **React Native architecture**
+<div align="center">
 
----
+`hamza@hamzaos:~$ hire` → [hamalhamza@gmail.com](mailto:hamalhamza@gmail.com)
 
-### 📫 Contact Me
-- **Email:** hamalhamza@gmail.com  
-- **Portfolio:** https://hamza-hamal.netlify.app  
-- **GitHub:** https://github.com/Hamza109  
-
----
-
-### 📊 GitHub Stats
-<p align="left">
-  <img src="https://komarev.com/ghpvc/?username=Hamza109" alt="profile views" />
-</p>
-
-![Hamza's GitHub stats](https://github-readme-stats.vercel.app/api?username=Hamza109&show_icons=true&include_all_commits=true)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Hamza109&layout=compact)
+</div>
